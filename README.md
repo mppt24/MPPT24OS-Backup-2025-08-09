@@ -1,5 +1,7 @@
 # MPPT24OS — Backup 2025-08-09
 
+[Guia de leitura, infográfico e cuidados](GUIA.md)
+
 Repositório de **arquivo/backup**.  
 A release \"v2025-08-09\" contém os artefactos comprimidos.
 
