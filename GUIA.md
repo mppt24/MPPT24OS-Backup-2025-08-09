@@ -1,5 +1,7 @@
 # Guia de MPPT24OS · Arquivo
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Arquivo de 9 de agosto de 2025.
 
 Cópia histórica com artefactos na release.
