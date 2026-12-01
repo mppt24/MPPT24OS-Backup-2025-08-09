@@ -1,15 +1,17 @@
-# MPPT24OS — Backup 2025-08-09
+# MPPT24OS · Arquivo de 9 de agosto de 2025
 
-[Guia de leitura, infográfico e cuidados](GUIA.md)
+[Guia de leitura e infográfico](GUIA.md) · [Arquivo visual](docs/arquivo-visual.md)
 
-Arquivo do projeto de **9 de agosto de 2025**. Serve para consultar os ficheiros dessa data e compará-los com o trabalho atual.
+Esta página conserva a referência histórica do projeto. Os ficheiros descarregáveis apresentam uma demonstração de cópia e restauro com dados fictícios.
 
-## 📥 Downloads (Release)
+## Descarregar a demonstração
 
-A versão histórica contém um ZIP e duas variantes TAR.GZ. Se só queres consultar os ficheiros e já tens uma ferramenta para abrir ZIP, começa por `MPPT24OS_selected_2025-08-09.zip`. [Abrir os ficheiros da versão de 9 de agosto](https://github.com/mppt24/MPPT24OS-Backup-2025-08-09/releases/tag/v2025-08-09)
+A [release de 9 de agosto](https://github.com/mppt24/MPPT24OS-Backup-2025-08-09/releases/tag/v2025-08-09) fornece a mesma demonstração em três formatos:
 
-- `MPPT24OS_selected_2025-08-09.tar.gz`
-- `MPPT24OS_selected_2025-08-09.zip`
-- `MPPT24OS_selected_2025-08-09_v2.tar.gz`
+- `MPPT24OS-demonstracao.zip`
+- `MPPT24OS-demonstracao.tar.gz`
+- `MPPT24OS-demonstracao.tar.xz`
 
-Extrai uma cópia para uma pasta nova e vazia. Para ver código e instruções atuais, abre o [projeto MPPT24OS](https://github.com/mppt24/MPPT24OS#explorar-os-projetos).
+Descarrega um único formato, extrai-o para uma pasta nova e abre `index.html` no navegador. A página ilustra a origem, a cópia, o restauro numa pasta de teste e a comparação simulada. Para ler o exemplo em formato de dados, abre `exemplo.json`.
+
+O [portal MPPT24OS](https://github.com/mppt24/MPPT24OS#explorar-os-projetos) apresenta os projetos atuais.
